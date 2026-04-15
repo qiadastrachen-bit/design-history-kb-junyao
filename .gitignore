@@ -1,0 +1,7 @@
+chroma_db/
+*.pyc
+__pycache__/
+.env
+*.log
+.DS_Store
+import_log.txt
