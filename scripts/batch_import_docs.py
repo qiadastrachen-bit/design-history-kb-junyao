@@ -21,7 +21,7 @@ try:
     from llama_index.vector_stores.chroma import ChromaVectorStore
 except ImportError as e:
     print(f"[错误] 缺少依赖库: {e}")
-    print("请执行: pip install requests llama-index llama-index-llms-ollama chromadb docx2txt")
+    print("请执行: pip install requests llama-index llama-index-llms-ollama chromadb docx2txt pypdf")
     exit(1)
 
 
@@ -70,7 +70,7 @@ EMBED_MODEL = "nomic-embed-text"
 CHUNK_SIZE = 512
 CHUNK_OVERLAP = 50
 
-SUPPORTED_EXTENSIONS = [".md", ".txt", ".docx"]
+SUPPORTED_EXTENSIONS = [".md", ".txt", ".docx", ".pdf"]
 
 
 def check_ollama_service() -> bool:
@@ -149,7 +149,7 @@ def build_index(docs_dir: str, chroma_dir: str) -> VectorStoreIndex:
         ).load_data()
     except Exception as e:
         print(f"[错误] 加载文档失败: {e}")
-        print("请确认 docs 目录下有 .md / .txt / .docx 格式的文件")
+        print("请确认 docs 目录下有 .md / .txt / .docx / .pdf 格式的文件")
         return None
 
     if not documents:
@@ -192,10 +192,13 @@ def main():
     print(f"\n[INFO] 发现 {len(files)} 个文档文件:")
     for f in files:
         size = os.path.getsize(f)
-        print(f"  - {os.path.basename(f)} ({size:,} bytes)")
+        # 处理 Windows GBK 编码问题：替换无法编码的字符
+        name = os.path.basename(f)
+        safe_name = name.encode("gbk", errors="replace").decode("gbk")
+        print(f"  - {safe_name} ({size:,} bytes)")
 
     if not files:
-        print("[警告] 未找到任何文档。请将 .md/.txt/.docx 文件放入 docs 目录")
+        print("[警告] 未找到任何文档。请将 .md/.txt/.docx/.pdf 文件放入 docs 目录")
         return
 
     # 4. 构建索引

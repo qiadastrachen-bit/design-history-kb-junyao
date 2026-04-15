@@ -1,0 +1,2 @@
+Vector count: 907
+Vector DB OK!

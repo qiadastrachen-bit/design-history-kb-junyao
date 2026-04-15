@@ -1,0 +1,20 @@
+Collection: design_history_docs
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import chromadb; cc=chromadb.PersistentClient(path=r'D:\设计史\chroma_db'); col=cc.get_collection('design_history_docs'); print(f'Collection: design_history_docs'); print(f'Vector count: {col.count()}'); print('Vector DB OK!')
+                                                                                                                                                                                                ~~~~~~~~~^^
+  File "C:\Users\Lenovo\miniconda3\envs\2024212949\Lib\site-packages\chromadb\api\models\Collection.py", line 45, in count
+    return self._client._count(
+           ~~~~~~~~~~~~~~~~~~~^
+        collection_id=self.id,
+        ^^^^^^^^^^^^^^^^^^^^^^
+        tenant=self.tenant,
+        ^^^^^^^^^^^^^^^^^^^
+        database=self.database,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Lenovo\miniconda3\envs\2024212949\Lib\site-packages\chromadb\api\rust.py", line 354, in _count
+    return self.bindings.count(str(collection_id), tenant, database)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+chromadb.errors.InternalError: Error executing plan: Error sending backfill request to compactor: Error constructing hnsw segment reader: Error creating hnsw segment reader: Error loading hnsw index

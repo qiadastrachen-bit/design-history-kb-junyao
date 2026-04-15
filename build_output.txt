@@ -1,0 +1,47 @@
+==================================================
+  文档批量导入 - 国宝文物知识库构建
+==================================================
+[OK] Ollama 服务可用，已安装模型: ['nomic-embed-text:latest', 'deepseek-r1:7b']
+[OK] 嵌入模型 nomic-embed-text 已存在
+
+[INFO] 发现 25 个文档文件:
+  - _宋钧窑月白釉出戟尊.pdf (1,216,383 bytes)
+  - “钧窑学”提出的前前后后.pdf (1,472,365 bytes)
+  - 从传统到现代：钧窑现代陶艺的嵌入.pdf (531,654 bytes)
+  - 任晓飞：当代中国钧窑生活陶艺先锋.pdf (3,003,349 bytes)
+  - 卷泥片雕塑：当代钧窑造型艺术的新高度.pdf (417,247 bytes)
+  - 古韵新饰——宋代钧窑梅瓶视觉元素在现代玉石首饰设计中的创新演绎.pdf (1,606,590 bytes)
+  - 如何表述传统技艺——基于钧窑科技史述实践.pdf (609,029 bytes)
+  - 宋代钧窑的工艺创新.pdf (246,847 bytes)
+  - 嵌入与成长：钧窑现代陶艺的类型学研究.pdf (8,809,619 bytes)
+  - 探寻钧窑之路——2001年神垕钧窑发掘追忆.pdf (698,560 bytes)
+  - 明清仿钧窑瓷器的文献考察.pdf (306,493 bytes)
+  - 氧化铁及分相结构对钧窑蓝色系釉的呈色作用.pdf (1,581,591 bytes)
+  - 王洪伟钧窑研究学术思想述评.pdf (1,549,584 bytes)
+  - 秘色瓷莲花碗知识要点.md (2,724 bytes)
+  - 试论钧窑手拉坯技艺.pdf (288,144 bytes)
+  - 钧窑出戟尊的美学特征研究 (1).pdf (1,325,171 bytes)
+  - 钧窑出戟尊的美学特征研究 (2).pdf (1,325,171 bytes)
+  - 钧窑出戟尊的美学特征研究.pdf (1,325,171 bytes)
+  - 钧窑学论纲：历史、理论及其方法.pdf (1,377,750 bytes)
+  - 钧窑月白釉出戟尊知识要点.md (4,252 bytes)
+  - 钧窑研究的史学困境及方法论反思——一种学术史的考察(一)???.pdf (1,067,510 bytes)
+  - 钧窑研究的史学困境及方法论反思——一种学术史的考察(二).pdf (525,950 bytes)
+  - 钧窑考古与研究述论(上).pdf (1,497,240 bytes)
+  - 钧窑考古与研究述论(下).pdf (1,364,494 bytes)
+  - （故宫博物馆）钧窑月白铀出戟尊.txt (1,829 bytes)
+
+[INFO] 加载文档目录: D:\设计史\docs
+2026-04-15 13:56:43,001 - WARNING - Multiple definitions in dictionary at byte 0x1288d3 for key /MediaBox
+[OK] 成功加载 123 个文档
+[INFO] 正在构建向量索引（首次运行可能需要几分钟）...
+Parsing nodes:   0%|          | 0/123 [00:00<?, ?it/s]Parsing nodes:   1%|          | 1/123 [00:01<02:56,  1.44s/it]Parsing nodes:  28%|██▊       | 35/123 [00:01<00:02, 31.13it/s]Parsing nodes:  66%|██████▌   | 81/123 [00:01<00:00, 79.78it/s]Parsing nodes:  92%|█████████▏| 113/123 [00:01<00:00, 111.13it/s]Parsing nodes: 100%|██████████| 123/123 [00:01<00:00, 69.12it/s] 
+Generating embeddings:   0%|          | 0/907 [00:00<?, ?it/s]Generating embeddings:   1%|          | 10/907 [00:02<03:45,  3.97it/s]Generating embeddings:   2%|▏         | 20/907 [00:04<03:04,  4.81it/s]Generating embeddings:   3%|▎         | 30/907 [00:06<02:51,  5.11it/s]Generating embeddings:   4%|▍         | 40/907 [00:07<02:41,  5.37it/s]Generating embeddings:   6%|▌         | 50/907 [00:09<02:32,  5.62it/s]Generating embeddings:   7%|▋         | 60/907 [00:11<02:27,  5.75it/s]Generating embeddings:   8%|▊         | 70/907 [00:12<02:23,  5.82it/s]Generating embeddings:   9%|▉         | 80/907 [00:14<02:22,  5.80it/s]Generating embeddings:  10%|▉         | 90/907 [00:16<02:18,  5.92it/s]Generating embeddings:  11%|█         | 100/907 [00:17<02:09,  6.22it/s]Generating embeddings:  12%|█▏        | 110/907 [00:19<02:14,  5.91it/s]Generating embeddings:  13%|█▎        | 120/907 [00:21<02:24,  5.45it/s]Generating embeddings:  14%|█▍        | 130/907 [00:23<02:28,  5.23it/s]Generating embeddings:  15%|█▌        | 140/907 [00:25<02:30,  5.11it/s]Generating embeddings:  17%|█▋        | 150/907 [00:28<02:36,  4.83it/s]Generating embeddings:  18%|█▊        | 160/907 [00:31<02:55,  4.27it/s]Generating embeddings:  19%|█▊        | 170/907 [00:33<03:01,  4.05it/s]Generating embeddings:  20%|█▉        | 180/907 [00:36<03:01,  4.00it/s]Generating embeddings:  21%|██        | 190/907 [00:38<02:55,  4.08it/s]Generating embeddings:  22%|██▏       | 200/907 [00:40<02:46,  4.26it/s]Generating embeddings:  23%|██▎       | 210/907 [00:42<02:28,  4.69it/s]Generating embeddings:  24%|██▍       | 220/907 [00:44<02:24,  4.75it/s]Generating embeddings:  25%|██▌       | 230/907 [00:46<02:19,  4.84it/s]Generating embeddings:  26%|██▋       | 240/907 [00:48<02:19,  4.80it/s]Generating embeddings:  28%|██▊       | 250/907 [00:50<02:12,  4.94it/s]Generating embeddings:  29%|██▊       | 260/907 [00:53<02:20,  4.61it/s]Generating embeddings:  30%|██▉       | 270/907 [00:54<02:14,  4.75it/s]Generating embeddings:  31%|███       | 280/907 [00:56<02:09,  4.86it/s]Generating embeddings:  32%|███▏      | 290/907 [00:59<02:09,  4.75it/s]Generating embeddings:  33%|███▎      | 300/907 [01:02<02:25,  4.18it/s]Generating embeddings:  34%|███▍      | 310/907 [01:04<02:29,  3.99it/s]Generating embeddings:  35%|███▌      | 320/907 [01:08<02:37,  3.72it/s]Generating embeddings:  36%|███▋      | 330/907 [01:10<02:32,  3.78it/s]Generating embeddings:  37%|███▋      | 340/907 [01:12<02:19,  4.06it/s]Generating embeddings:  39%|███▊      | 350/907 [01:14<02:11,  4.24it/s]Generating embeddings:  40%|███▉      | 360/907 [01:16<02:03,  4.43it/s]Generating embeddings:  41%|████      | 370/907 [01:18<01:57,  4.56it/s]Generating embeddings:  42%|████▏     | 380/907 [01:20<01:50,  4.76it/s]Generating embeddings:  43%|████▎     | 390/907 [01:23<01:54,  4.52it/s]Generating embeddings:  44%|████▍     | 400/907 [01:25<01:52,  4.52it/s]Generating embeddings:  45%|████▌     | 410/907 [01:27<01:51,  4.46it/s]Generating embeddings:  46%|████▋     | 420/907 [01:29<01:46,  4.58it/s]Generating embeddings:  47%|████▋     | 430/907 [01:31<01:36,  4.97it/s]Generating embeddings:  49%|████▊     | 440/907 [01:34<01:47,  4.33it/s]Generating embeddings:  50%|████▉     | 450/907 [01:37<01:55,  3.96it/s]Generating embeddings:  51%|█████     | 460/907 [01:40<01:56,  3.83it/s]Generating embeddings:  52%|█████▏    | 470/907 [01:43<01:59,  3.64it/s]Generating embeddings:  53%|█████▎    | 480/907 [01:46<01:58,  3.61it/s]Generating embeddings:  54%|█████▍    | 490/907 [01:48<01:45,  3.96it/s]Generating embeddings:  55%|█████▌    | 500/907 [01:50<01:37,  4.19it/s]Generating embeddings:  56%|█████▌    | 510/907 [01:52<01:31,  4.36it/s]Generating embeddings:  57%|█████▋    | 520/907 [01:55<01:34,  4.07it/s]Generating embeddings:  58%|█████▊    | 530/907 [01:57<01:34,  3.99it/s]Generating embeddings:  60%|█████▉    | 540/907 [02:00<01:36,  3.82it/s]Generating embeddings:  61%|██████    | 550/907 [02:03<01:34,  3.77it/s]Generating embeddings:  62%|██████▏   | 560/907 [02:05<01:32,  3.77it/s]Generating embeddings:  63%|██████▎   | 570/907 [02:08<01:27,  3.85it/s]Generating embeddings:  64%|██████▍   | 580/907 [02:10<01:24,  3.89it/s]Generating embeddings:  65%|██████▌   | 590/907 [02:13<01:19,  3.98it/s]Generating embeddings:  66%|██████▌   | 600/907 [02:15<01:18,  3.92it/s]Generating embeddings:  67%|██████▋   | 610/907 [02:18<01:17,  3.84it/s]Generating embeddings:  68%|██████▊   | 620/907 [02:21<01:15,  3.81it/s]Generating embeddings:  69%|██████▉   | 630/907 [02:23<01:12,  3.84it/s]Generating embeddings:  71%|███████   | 640/907 [02:25<01:03,  4.18it/s]Generating embeddings:  72%|███████▏  | 650/907 [02:27<00:56,  4.58it/s]Generating embeddings:  73%|███████▎  | 660/907 [02:29<00:52,  4.70it/s]Generating embeddings:  74%|███████▍  | 670/907 [02:31<00:48,  4.87it/s]Generating embeddings:  75%|███████▍  | 680/907 [02:33<00:45,  4.97it/s]Generating embeddings:  76%|███████▌  | 690/907 [02:35<00:44,  4.83it/s]Generating embeddings:  77%|███████▋  | 700/907 [02:37<00:41,  5.00it/s]Generating embeddings:  78%|███████▊  | 710/907 [02:39<00:38,  5.08it/s]Generating embeddings:  79%|███████▉  | 720/907 [02:41<00:36,  5.11it/s]Generating embeddings:  80%|████████  | 730/907 [02:42<00:33,  5.30it/s]Generating embeddings:  82%|████████▏ | 740/907 [02:44<00:30,  5.48it/s]Generating embeddings:  83%|████████▎ | 750/907 [02:46<00:27,  5.79it/s]Generating embeddings:  84%|████████▍ | 760/907 [02:47<00:25,  5.79it/s]Generating embeddings:  85%|████████▍ | 770/907 [02:49<00:25,  5.31it/s]Generating embeddings:  86%|████████▌ | 780/907 [02:51<00:24,  5.26it/s]Generating embeddings:  87%|████████▋ | 790/907 [02:53<00:20,  5.65it/s]Generating embeddings:  88%|████████▊ | 800/907 [02:55<00:18,  5.77it/s]Generating embeddings:  89%|████████▉ | 810/907 [02:56<00:16,  5.75it/s]Generating embeddings:  90%|█████████ | 820/907 [02:58<00:15,  5.62it/s]Generating embeddings:  92%|█████████▏| 830/907 [03:00<00:14,  5.27it/s]Generating embeddings:  93%|█████████▎| 840/907 [03:03<00:14,  4.70it/s]Generating embeddings:  94%|█████████▎| 850/907 [03:05<00:12,  4.49it/s]Generating embeddings:  95%|█████████▍| 860/907 [03:08<00:11,  4.09it/s]Generating embeddings:  96%|█████████▌| 870/907 [03:11<00:09,  3.96it/s]Generating embeddings:  97%|█████████▋| 880/907 [03:14<00:06,  3.93it/s]Generating embeddings:  98%|█████████▊| 890/907 [03:17<00:04,  3.70it/s]Generating embeddings:  99%|█████████▉| 900/907 [03:19<00:01,  3.71it/s]Generating embeddings: 100%|██████████| 907/907 [03:21<00:00,  3.78it/s]Generating embeddings: 100%|██████████| 907/907 [03:21<00:00,  4.50it/s]
+[OK] 向量索引构建完成！数据存储在: D:\设计史\chroma_db
+
+==================================================
+  知识库构建成功！
+  文档数: 25
+  向量库: D:\设计史\chroma_db
+  现在可以使用 query.py 进行知识检索了
+==================================================
