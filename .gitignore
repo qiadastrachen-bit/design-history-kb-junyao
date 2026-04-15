@@ -5,3 +5,6 @@ __pycache__/
 *.log
 .DS_Store
 import_log.txt
+build_output*.txt
+test_output*.txt
+query_test*.txt
